@@ -1,0 +1,7 @@
+numpy>=1.26,<2
+torch==2.2.2
+sentence-transformers==3.4.1
+chromadb==1.5.9
+onnxruntime==1.20.1
+bcrypt<5.1
+ollama==0.6.5

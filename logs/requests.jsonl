@@ -1,0 +1,5 @@
+{"question": "How do I add an item to my cart?", "cache_hit": true, "similarity": 0.9999998807907104, "latency_ms": 182.15, "input_tokens": 0, "output_tokens": 0, "total_tokens": 0}
+{"question": "Can I get custom engraving on a product?", "cache_hit": true, "similarity": 1.0, "latency_ms": 77.67, "input_tokens": 0, "output_tokens": 0, "total_tokens": 0}
+{"question": "Can you suggest me links to some floor lamps?", "cache_hit": false, "similarity": 0.2503548860549927, "latency_ms": 43475.08, "input_tokens": 86, "output_tokens": 406, "total_tokens": 492}
+{"question": "Can I not return this item?", "matched_question": "How do I return a product?", "cache_hit": false, "negation_guard_triggered": true, "similarity": 0.6261864304542542, "latency_ms": 60198.78, "input_tokens": 83, "output_tokens": 742, "total_tokens": 825}
+{"question": "Where is my order ORD-12345?", "matched_question": null, "cache_hit": false, "negation_guard_triggered": false, "user_specific_cache_skipped": true, "similarity": null, "latency_ms": 32827.67, "input_tokens": 88, "output_tokens": 375, "total_tokens": 463}

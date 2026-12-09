@@ -1,0 +1,101 @@
+test_id,question,expected_faq_id,nearest_faq_id,nearest_faq_question,similarity,threshold,outcome
+t001,Is this item in stock right now?,faq_01,faq_01,Is this product available?,0.588802,0.75,below_threshold
+t002,Ye product available hai kya?,faq_01,faq_01,Is this product available?,0.566207,0.75,below_threshold
+t003,How do I see if it’s in stock on the website?,faq_02,faq_02,How can I check whether a product is in stock online?,0.733262,0.75,below_threshold
+t004,Online stock kaise check karun?,faq_02,faq_02,How can I check whether a product is in stock online?,0.764076,0.75,correct_hit
+t005,Can I find out if a nearby branch has this item?,faq_03,faq_03,How can I check whether an item is available in a store?,0.415155,0.75,below_threshold
+t006,Store mein ye item milega kya?,faq_03,faq_03,How can I check whether an item is available in a store?,0.440956,0.75,below_threshold
+t007,Where are the specifications and description listed?,faq_04,faq_04,Where can I find details about a product?,0.607503,0.75,below_threshold
+t008,Product ki details kahan milengi?,faq_04,faq_04,Where can I find details about a product?,0.795119,0.75,correct_hit
+t009,The item I bought seems faulty. What should I do?,faq_05,faq_16,What should I do if an item is missing from my delivery?,0.631692,0.75,wrong_nearest_below_threshold
+t010,"Product kharab nikla, ab kya karun?",faq_05,faq_04,Where can I find details about a product?,0.462339,0.75,wrong_nearest_below_threshold
+t011,How do I put this product in my basket?,faq_06,faq_06,How do I add an item to my cart?,0.583691,0.75,below_threshold
+t012,Isko cart mein kaise add karte hain?,faq_06,faq_06,How do I add an item to my cart?,0.385248,0.75,below_threshold
+t013,I added something by mistake. How can I take it out of the cart?,faq_07,faq_07,How do I remove an item from my cart?,0.685072,0.75,below_threshold
+t014,Cart se item kaise hataun?,faq_07,faq_06,How do I add an item to my cart?,0.571808,0.75,wrong_nearest_below_threshold
+t015,What ways can I pay at checkout?,faq_08,faq_08,Which payment methods can I use?,0.631079,0.75,below_threshold
+t016,Payment ke kaun kaun se options hain?,faq_08,faq_09,How do I pay for my order?,0.377294,0.75,wrong_nearest_below_threshold
+t017,What are the steps to pay for the items I ordered?,faq_09,faq_09,How do I pay for my order?,0.770308,0.75,correct_hit
+t018,Order ka payment kaise karna hai?,faq_09,faq_09,How do I pay for my order?,0.750037,0.75,correct_hit
+t019,Checkout won’t accept my payment. Any advice?,faq_10,faq_10,What should I do if my payment fails?,0.719820,0.75,below_threshold
+t020,"Payment fail ho raha hai, kya try karun?",faq_10,faq_10,What should I do if my payment fails?,0.539454,0.75,below_threshold
+t021,How much will delivery shipping add to my purchase?,faq_11,faq_11,Where can I find the shipping cost?,0.724620,0.75,below_threshold
+t022,Shipping charges kahan check honge?,faq_11,faq_11,Where can I find the shipping cost?,0.455715,0.75,below_threshold
+t023,How can I find out when my order is expected to arrive?,faq_12,faq_20,Where can I check my order status?,0.781715,0.75,false_hit
+t024,"Mera parcel kab tak aayega, estimated date kahan dekhu?",faq_12,faq_12,Where can I check the estimated delivery date?,0.535332,0.75,below_threshold
+t025,Where can I follow my package while it’s on the way?,faq_13,faq_13,How can I track my shipment?,0.449516,0.75,below_threshold
+t026,Shipment track kaise karun?,faq_13,faq_13,How can I track my shipment?,0.552736,0.75,below_threshold
+t027,My parcel has a delivery problem. How do I report it?,faq_14,faq_14,How do I report a problem with my delivery?,0.818522,0.75,correct_hit
+t028,"Delivery mein issue hai, kisko bataun?",faq_14,faq_14,How do I report a problem with my delivery?,0.616325,0.75,below_threshold
+t029,The package arrived with a damaged item. What now?,faq_15,faq_15,What should I do if my delivery arrives damaged?,0.624226,0.75,below_threshold
+t030,"Parcel mein product toot gaya hai, report kaise karun?",faq_15,faq_01,Is this product available?,0.376520,0.75,wrong_nearest_below_threshold
+t031,One product wasn’t in the package. How can I tell support?,faq_16,faq_01,Is this product available?,0.546793,0.75,wrong_nearest_below_threshold
+t032,"Delivery se ek item missing hai, kya karun?",faq_16,faq_16,What should I do if an item is missing from my delivery?,0.658103,0.75,below_threshold
+t033,I received a different product from the one I ordered. How do I report it?,faq_17,faq_17,How do I report receiving the wrong item?,0.700202,0.75,below_threshold
+t034,"Galat item deliver hua hai, kaise report karun?",faq_17,faq_17,How do I report receiving the wrong item?,0.311248,0.75,below_threshold
+t035,Where do I go to request an order cancellation?,faq_18,faq_18,How can I cancel an order?,0.881666,0.75,correct_hit
+t036,"Mujhe apna order cancel karna hai, kaise hoga?",faq_18,faq_18,How can I cancel an order?,0.642747,0.75,below_threshold
+t037,I need to edit something in an order I just placed. How?,faq_19,faq_19,Can I change an order after placing it?,0.744948,0.75,below_threshold
+t038,"Order place ho gaya, ab usmein change kar sakta hoon?",faq_19,faq_19,Can I change an order after placing it?,0.581751,0.75,below_threshold
+t039,How do I see the latest status of my purchase?,faq_20,faq_20,Where can I check my order status?,0.614051,0.75,below_threshold
+t040,Mere order ka status kahan check hoga?,faq_20,faq_20,Where can I check my order status?,0.599356,0.75,below_threshold
+t041,Where can I look up the orders I placed before?,faq_21,faq_21,Where can I find my past orders?,0.824477,0.75,correct_hit
+t042,Purane orders ki list kahan milegi?,faq_21,faq_21,Where can I find my past orders?,0.486056,0.75,below_threshold
+t043,How can I get a copy of my purchase invoice?,faq_22,faq_22,How can I download an invoice?,0.652638,0.75,below_threshold
+t044,Invoice download kahan se karun?,faq_22,faq_22,How can I download an invoice?,0.731665,0.75,below_threshold
+t045,Where are the rules for returning purchases explained?,faq_23,faq_23,What is the store’s return policy?,0.779300,0.75,correct_hit
+t046,Return karne ke store ke rules kya hain?,faq_23,faq_23,What is the store’s return policy?,0.588323,0.75,below_threshold
+t047,I want to send this item back. What’s the process?,faq_24,faq_16,What should I do if an item is missing from my delivery?,0.600663,0.75,wrong_nearest_below_threshold
+t048,Product wapas bhejne ka process kya hai?,faq_24,faq_04,Where can I find details about a product?,0.475888,0.75,wrong_nearest_below_threshold
+t049,How do I submit a return through the website?,faq_25,faq_25,How do I start an online return?,0.649414,0.75,below_threshold
+t050,Online return start kaise karte hain?,faq_25,faq_25,How do I start an online return?,0.689050,0.75,below_threshold
+t051,I’d prefer a different product. How do exchanges work?,faq_26,faq_26,How can I exchange a product?,0.729380,0.75,below_threshold
+t052,"Item exchange karwana hai, kya process hai?",faq_26,faq_26,How can I exchange a product?,0.550790,0.75,below_threshold
+t053,Where can I read how refunds are handled?,faq_27,faq_27,Where can I find the refund policy?,0.860564,0.75,correct_hit
+t054,Refund policy kahan dekh sakta hoon?,faq_27,faq_27,Where can I find the refund policy?,0.368831,0.75,below_threshold
+t055,What do I need to do to ask for my money back?,faq_28,faq_28,How do I request a refund?,0.655521,0.75,below_threshold
+t056,Refund ke liye request kaise bhejun?,faq_28,faq_21,Where can I find my past orders?,0.308541,0.75,wrong_nearest_below_threshold
+t057,How can I find out what’s happening with my refund?,faq_29,faq_29,Where can I check my refund status?,0.858429,0.75,correct_hit
+t058,Mere refund ka update kahan check karun?,faq_29,faq_27,Where can I find the refund policy?,0.732993,0.75,wrong_nearest_below_threshold
+t059,Where do I reach the store’s support team?,faq_30,faq_30,How can I contact customer service?,0.609572,0.75,below_threshold
+t060,Customer care se contact kaise karun?,faq_30,faq_30,How can I contact customer service?,0.697688,0.75,below_threshold
+t061,Can you wrap my purchase as a gift?,none,faq_16,What should I do if an item is missing from my delivery?,0.514618,0.75,correct_reject
+t062,Gift wrapping ka option hai kya?,none,faq_16,What should I do if an item is missing from my delivery?,0.357741,0.75,correct_reject
+t063,How do I buy a gift card for someone?,none,faq_09,How do I pay for my order?,0.386196,0.75,correct_reject
+t064,Gift card kaise khareed sakta hoon?,none,faq_16,What should I do if an item is missing from my delivery?,0.333629,0.75,correct_reject
+t065,Can I use a gift card to pay for an order?,none,faq_09,How do I pay for my order?,0.681637,0.75,correct_reject
+t066,Gift card redeem kahan karte hain?,none,faq_16,What should I do if an item is missing from my delivery?,0.380030,0.75,correct_reject
+t067,How do I check the remaining balance on my gift card?,none,faq_29,Where can I check my refund status?,0.477065,0.75,correct_reject
+t068,"Gift card mein kitna balance bacha hai, kaise pata chalega?",none,faq_01,Is this product available?,0.192381,0.75,correct_reject
+t069,Does the store have a loyalty rewards program?,none,faq_23,What is the store’s return policy?,0.617063,0.75,correct_reject
+t070,Rewards points ka program available hai?,none,faq_01,Is this product available?,0.315862,0.75,correct_reject
+t071,How can I earn points on purchases?,none,faq_26,How can I exchange a product?,0.408578,0.75,correct_reject
+t072,Shopping se points kaise milte hain?,none,faq_03,How can I check whether an item is available in a store?,0.385853,0.75,correct_reject
+t073,Can I redeem loyalty points for a discount?,none,faq_29,Where can I check my refund status?,0.483973,0.75,correct_reject
+t074,Points use karke discount mil sakta hai?,none,faq_23,What is the store’s return policy?,0.361591,0.75,correct_reject
+t075,My promo code says it has expired. Can it be extended?,none,faq_01,Is this product available?,0.334061,0.75,correct_reject
+t076,"Coupon code expire ho gaya, ab kya karun?",none,faq_01,Is this product available?,0.216457,0.75,correct_reject
+t077,Can I apply two discount codes to one purchase?,none,faq_08,Which payment methods can I use?,0.411794,0.75,correct_reject
+t078,Ek order mein do promo codes laga sakte hain?,none,faq_23,What is the store’s return policy?,0.292363,0.75,correct_reject
+t079,Where do I enter a coupon code?,none,faq_22,How can I download an invoice?,0.332180,0.75,correct_reject
+t080,Discount code checkout mein kahan dalun?,none,faq_03,How can I check whether an item is available in a store?,0.300412,0.75,correct_reject
+t081,Can I save products to a wishlist for later?,none,faq_04,Where can I find details about a product?,0.384654,0.75,correct_reject
+t082,Wishlist mein item kaise save karun?,none,faq_01,Is this product available?,0.302666,0.75,correct_reject
+t083,Is there a way to share my wishlist?,none,faq_21,Where can I find my past orders?,0.373627,0.75,correct_reject
+t084,Apni wishlist kisi ke saath share kar sakta hoon?,none,faq_16,What should I do if an item is missing from my delivery?,0.218665,0.75,correct_reject
+t085,Can I get notified when a saved item goes on sale?,none,faq_03,How can I check whether an item is available in a store?,0.639172,0.75,correct_reject
+t086,Wishlist wale product par sale aaye toh alert milega?,none,faq_03,How can I check whether an item is available in a store?,0.478299,0.75,correct_reject
+t087,Do you offer a price match if another store is cheaper?,none,faq_23,What is the store’s return policy?,0.579173,0.75,correct_reject
+t088,"Dusri website par sasta hai, price match karoge?",none,faq_02,How can I check whether a product is in stock online?,0.290344,0.75,correct_reject
+t089,Can I get a price adjustment after buying something that goes on sale?,none,faq_23,What is the store’s return policy?,0.550778,0.75,correct_reject
+t090,"Maine abhi khareeda aur ab sale hai, price adjust ho sakta hai?",none,faq_23,What is the store’s return policy?,0.362759,0.75,correct_reject
+t091,Can I sign up for automatic monthly delivery of this item?,none,faq_12,Where can I check the estimated delivery date?,0.589560,0.75,correct_reject
+t092,Har mahine automatic delivery set kar sakta hoon?,none,faq_12,Where can I check the estimated delivery date?,0.532482,0.75,correct_reject
+t093,How do I pause or skip my next subscription shipment?,none,faq_18,How can I cancel an order?,0.572635,0.75,correct_reject
+t094,Subscription ki next delivery skip kaise karun?,none,faq_14,How do I report a problem with my delivery?,0.448374,0.75,correct_reject
+t095,Do you sell products in bulk to businesses?,none,faq_04,Where can I find details about a product?,0.448271,0.75,correct_reject
+t096,Business ke liye bulk order kar sakte hain?,none,faq_23,What is the store’s return policy?,0.414332,0.75,correct_reject
+t097,Can I add a personal message to a gift order?,none,faq_19,Can I change an order after placing it?,0.453356,0.75,correct_reject
+t098,Gift order ke saath message bhejne ka option hai?,none,faq_09,How do I pay for my order?,0.543295,0.75,correct_reject
+t099,Do you have a referral program for inviting friends?,none,faq_30,How can I contact customer service?,0.414890,0.75,correct_reject
+t100,Friend ko refer karne par reward milta hai?,none,faq_23,What is the store’s return policy?,0.195214,0.75,correct_reject

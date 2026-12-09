@@ -1,0 +1,100 @@
+{"test_id":"t001","question":"Is this item in stock right now?","expected_faq_id":"faq_01"}
+{"test_id":"t002","question":"Ye product available hai kya?","expected_faq_id":"faq_01"}
+{"test_id":"t003","question":"How do I see if it’s in stock on the website?","expected_faq_id":"faq_02"}
+{"test_id":"t004","question":"Online stock kaise check karun?","expected_faq_id":"faq_02"}
+{"test_id":"t005","question":"Can I find out if a nearby branch has this item?","expected_faq_id":"faq_03"}
+{"test_id":"t006","question":"Store mein ye item milega kya?","expected_faq_id":"faq_03"}
+{"test_id":"t007","question":"Where are the specifications and description listed?","expected_faq_id":"faq_04"}
+{"test_id":"t008","question":"Product ki details kahan milengi?","expected_faq_id":"faq_04"}
+{"test_id":"t009","question":"The item I bought seems faulty. What should I do?","expected_faq_id":"faq_05"}
+{"test_id":"t010","question":"Product kharab nikla, ab kya karun?","expected_faq_id":"faq_05"}
+{"test_id":"t011","question":"How do I put this product in my basket?","expected_faq_id":"faq_06"}
+{"test_id":"t012","question":"Isko cart mein kaise add karte hain?","expected_faq_id":"faq_06"}
+{"test_id":"t013","question":"I added something by mistake. How can I take it out of the cart?","expected_faq_id":"faq_07"}
+{"test_id":"t014","question":"Cart se item kaise hataun?","expected_faq_id":"faq_07"}
+{"test_id":"t015","question":"What ways can I pay at checkout?","expected_faq_id":"faq_08"}
+{"test_id":"t016","question":"Payment ke kaun kaun se options hain?","expected_faq_id":"faq_08"}
+{"test_id":"t017","question":"What are the steps to pay for the items I ordered?","expected_faq_id":"faq_09"}
+{"test_id":"t018","question":"Order ka payment kaise karna hai?","expected_faq_id":"faq_09"}
+{"test_id":"t019","question":"Checkout won’t accept my payment. Any advice?","expected_faq_id":"faq_10"}
+{"test_id":"t020","question":"Payment fail ho raha hai, kya try karun?","expected_faq_id":"faq_10"}
+{"test_id":"t021","question":"How much will delivery shipping add to my purchase?","expected_faq_id":"faq_11"}
+{"test_id":"t022","question":"Shipping charges kahan check honge?","expected_faq_id":"faq_11"}
+{"test_id":"t023","question":"How can I find out when my order is expected to arrive?","expected_faq_id":"faq_12"}
+{"test_id":"t024","question":"Mera parcel kab tak aayega, estimated date kahan dekhu?","expected_faq_id":"faq_12"}
+{"test_id":"t025","question":"Where can I follow my package while it’s on the way?","expected_faq_id":"faq_13"}
+{"test_id":"t026","question":"Shipment track kaise karun?","expected_faq_id":"faq_13"}
+{"test_id":"t027","question":"My parcel has a delivery problem. How do I report it?","expected_faq_id":"faq_14"}
+{"test_id":"t028","question":"Delivery mein issue hai, kisko bataun?","expected_faq_id":"faq_14"}
+{"test_id":"t029","question":"The package arrived with a damaged item. What now?","expected_faq_id":"faq_15"}
+{"test_id":"t030","question":"Parcel mein product toot gaya hai, report kaise karun?","expected_faq_id":"faq_15"}
+{"test_id":"t031","question":"One product wasn’t in the package. How can I tell support?","expected_faq_id":"faq_16"}
+{"test_id":"t032","question":"Delivery se ek item missing hai, kya karun?","expected_faq_id":"faq_16"}
+{"test_id":"t033","question":"I received a different product from the one I ordered. How do I report it?","expected_faq_id":"faq_17"}
+{"test_id":"t034","question":"Galat item deliver hua hai, kaise report karun?","expected_faq_id":"faq_17"}
+{"test_id":"t035","question":"Where do I go to request an order cancellation?","expected_faq_id":"faq_18"}
+{"test_id":"t036","question":"Mujhe apna order cancel karna hai, kaise hoga?","expected_faq_id":"faq_18"}
+{"test_id":"t037","question":"I need to edit something in an order I just placed. How?","expected_faq_id":"faq_19"}
+{"test_id":"t038","question":"Order place ho gaya, ab usmein change kar sakta hoon?","expected_faq_id":"faq_19"}
+{"test_id":"t039","question":"How do I see the latest status of my purchase?","expected_faq_id":"faq_20"}
+{"test_id":"t040","question":"Mere order ka status kahan check hoga?","expected_faq_id":"faq_20"}
+{"test_id":"t041","question":"Where can I look up the orders I placed before?","expected_faq_id":"faq_21"}
+{"test_id":"t042","question":"Purane orders ki list kahan milegi?","expected_faq_id":"faq_21"}
+{"test_id":"t043","question":"How can I get a copy of my purchase invoice?","expected_faq_id":"faq_22"}
+{"test_id":"t044","question":"Invoice download kahan se karun?","expected_faq_id":"faq_22"}
+{"test_id":"t045","question":"Where are the rules for returning purchases explained?","expected_faq_id":"faq_23"}
+{"test_id":"t046","question":"Return karne ke store ke rules kya hain?","expected_faq_id":"faq_23"}
+{"test_id":"t047","question":"I want to send this item back. What’s the process?","expected_faq_id":"faq_24"}
+{"test_id":"t048","question":"Product wapas bhejne ka process kya hai?","expected_faq_id":"faq_24"}
+{"test_id":"t049","question":"How do I submit a return through the website?","expected_faq_id":"faq_25"}
+{"test_id":"t050","question":"Online return start kaise karte hain?","expected_faq_id":"faq_25"}
+{"test_id":"t051","question":"I’d prefer a different product. How do exchanges work?","expected_faq_id":"faq_26"}
+{"test_id":"t052","question":"Item exchange karwana hai, kya process hai?","expected_faq_id":"faq_26"}
+{"test_id":"t053","question":"Where can I read how refunds are handled?","expected_faq_id":"faq_27"}
+{"test_id":"t054","question":"Refund policy kahan dekh sakta hoon?","expected_faq_id":"faq_27"}
+{"test_id":"t055","question":"What do I need to do to ask for my money back?","expected_faq_id":"faq_28"}
+{"test_id":"t056","question":"Refund ke liye request kaise bhejun?","expected_faq_id":"faq_28"}
+{"test_id":"t057","question":"How can I find out what’s happening with my refund?","expected_faq_id":"faq_29"}
+{"test_id":"t058","question":"Mere refund ka update kahan check karun?","expected_faq_id":"faq_29"}
+{"test_id":"t059","question":"Where do I reach the store’s support team?","expected_faq_id":"faq_30"}
+{"test_id":"t060","question":"Customer care se contact kaise karun?","expected_faq_id":"faq_30"}
+{"test_id":"t061","question":"Can you wrap my purchase as a gift?","expected_faq_id":"none"}
+{"test_id":"t062","question":"Gift wrapping ka option hai kya?","expected_faq_id":"none"}
+{"test_id":"t063","question":"How do I buy a gift card for someone?","expected_faq_id":"none"}
+{"test_id":"t064","question":"Gift card kaise khareed sakta hoon?","expected_faq_id":"none"}
+{"test_id":"t065","question":"Can I use a gift card to pay for an order?","expected_faq_id":"none"}
+{"test_id":"t066","question":"Gift card redeem kahan karte hain?","expected_faq_id":"none"}
+{"test_id":"t067","question":"How do I check the remaining balance on my gift card?","expected_faq_id":"none"}
+{"test_id":"t068","question":"Gift card mein kitna balance bacha hai, kaise pata chalega?","expected_faq_id":"none"}
+{"test_id":"t069","question":"Does the store have a loyalty rewards program?","expected_faq_id":"none"}
+{"test_id":"t070","question":"Rewards points ka program available hai?","expected_faq_id":"none"}
+{"test_id":"t071","question":"How can I earn points on purchases?","expected_faq_id":"none"}
+{"test_id":"t072","question":"Shopping se points kaise milte hain?","expected_faq_id":"none"}
+{"test_id":"t073","question":"Can I redeem loyalty points for a discount?","expected_faq_id":"none"}
+{"test_id":"t074","question":"Points use karke discount mil sakta hai?","expected_faq_id":"none"}
+{"test_id":"t075","question":"My promo code says it has expired. Can it be extended?","expected_faq_id":"none"}
+{"test_id":"t076","question":"Coupon code expire ho gaya, ab kya karun?","expected_faq_id":"none"}
+{"test_id":"t077","question":"Can I apply two discount codes to one purchase?","expected_faq_id":"none"}
+{"test_id":"t078","question":"Ek order mein do promo codes laga sakte hain?","expected_faq_id":"none"}
+{"test_id":"t079","question":"Where do I enter a coupon code?","expected_faq_id":"none"}
+{"test_id":"t080","question":"Discount code checkout mein kahan dalun?","expected_faq_id":"none"}
+{"test_id":"t081","question":"Can I save products to a wishlist for later?","expected_faq_id":"none"}
+{"test_id":"t082","question":"Wishlist mein item kaise save karun?","expected_faq_id":"none"}
+{"test_id":"t083","question":"Is there a way to share my wishlist?","expected_faq_id":"none"}
+{"test_id":"t084","question":"Apni wishlist kisi ke saath share kar sakta hoon?","expected_faq_id":"none"}
+{"test_id":"t085","question":"Can I get notified when a saved item goes on sale?","expected_faq_id":"none"}
+{"test_id":"t086","question":"Wishlist wale product par sale aaye toh alert milega?","expected_faq_id":"none"}
+{"test_id":"t087","question":"Do you offer a price match if another store is cheaper?","expected_faq_id":"none"}
+{"test_id":"t088","question":"Dusri website par sasta hai, price match karoge?","expected_faq_id":"none"}
+{"test_id":"t089","question":"Can I get a price adjustment after buying something that goes on sale?","expected_faq_id":"none"}
+{"test_id":"t090","question":"Maine abhi khareeda aur ab sale hai, price adjust ho sakta hai?","expected_faq_id":"none"}
+{"test_id":"t091","question":"Can I sign up for automatic monthly delivery of this item?","expected_faq_id":"none"}
+{"test_id":"t092","question":"Har mahine automatic delivery set kar sakta hoon?","expected_faq_id":"none"}
+{"test_id":"t093","question":"How do I pause or skip my next subscription shipment?","expected_faq_id":"none"}
+{"test_id":"t094","question":"Subscription ki next delivery skip kaise karun?","expected_faq_id":"none"}
+{"test_id":"t095","question":"Do you sell products in bulk to businesses?","expected_faq_id":"none"}
+{"test_id":"t096","question":"Business ke liye bulk order kar sakte hain?","expected_faq_id":"none"}
+{"test_id":"t097","question":"Can I add a personal message to a gift order?","expected_faq_id":"none"}
+{"test_id":"t098","question":"Gift order ke saath message bhejne ka option hai?","expected_faq_id":"none"}
+{"test_id":"t099","question":"Do you have a referral program for inviting friends?","expected_faq_id":"none"}
+{"test_id":"t100","question":"Friend ko refer karne par reward milta hai?","expected_faq_id":"none"}
